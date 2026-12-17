@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mariage.kodaprod.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mariage.kodaprod.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariage.kodaprod.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mariage.kodaprod.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mariage.kodaprod.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariage.kodaprod.com/es/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-couverture.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-fin.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-g9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mariage.kodaprod.com/images/mariage/brochure/photo-groupe.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/photographe-mariage-niort.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/photographe-mariage-la-rochelle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/photographe-mariage-poitiers.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/photographe-mariage-les-sables-d-olonne.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/avis.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/en/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mariage.kodaprod.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariage.kodaprod.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mariage.kodaprod.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mariage.kodaprod.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariage.kodaprod.com/es/"/>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/de/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mariage.kodaprod.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariage.kodaprod.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mariage.kodaprod.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mariage.kodaprod.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariage.kodaprod.com/es/"/>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/it/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mariage.kodaprod.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariage.kodaprod.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mariage.kodaprod.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mariage.kodaprod.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariage.kodaprod.com/es/"/>
+  </url>
+  <url>
+    <loc>https://mariage.kodaprod.com/es/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mariage.kodaprod.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariage.kodaprod.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mariage.kodaprod.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mariage.kodaprod.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariage.kodaprod.com/es/"/>
+  </url>
+</urlset>

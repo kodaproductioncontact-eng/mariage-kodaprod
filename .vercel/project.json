@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_EPFgcIYVPCyblKCwpXVbs6DxyB04",
+  "orgId": "team_AzSEtwwBosw9QL8vPhZT0AF7",
+  "projectName": "koda-offres",
+  "settings": {
+    "createdAt": 1786831040334,
+    "framework": null,
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}
