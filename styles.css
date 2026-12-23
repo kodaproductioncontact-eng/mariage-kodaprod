@@ -1505,3 +1505,19 @@ html[lang="es"] .tier-card.is-premium::before  { content: '◆ Foto y película 
   .header-nav { display: none; }
   .hamburger-btn { display: grid; }
 }
+
+/* ─── © Enzo Desbands sur les images tirées de ses films (Erwan, 23-12-2026) ───
+   Ordi : au survol, « © Enzo Desbands · tiré du film ». Écran tactile (pas de survol) :
+   « © Enzo Desbands », discret, toujours là. */
+.gallery-item.is-film::after { content: "© Enzo Desbands · tiré du film"; position: absolute; left: 10px; bottom: 9px; z-index: 2;
+  font: 500 11px/1 Inter, system-ui, sans-serif; letter-spacing: .01em; color: rgba(255,255,255,.94);
+  text-shadow: 0 1px 3px rgba(0,0,0,.6); pointer-events: none; opacity: 0; transform: translateY(3px);
+  transition: opacity .25s var(--ease), transform .25s var(--ease); }
+.gallery-item.is-film:hover::after, .gallery-item.is-film:focus-visible::after { opacity: 1; transform: none; }
+html[lang="en"] .gallery-item.is-film::after { content: "© Enzo Desbands · from the film"; }
+html[lang="de"] .gallery-item.is-film::after { content: "© Enzo Desbands · aus dem Film"; }
+html[lang="it"] .gallery-item.is-film::after { content: "© Enzo Desbands · dal film"; }
+html[lang="es"] .gallery-item.is-film::after { content: "© Enzo Desbands · de la película"; }
+@media (hover: none) {
+  html[lang] .gallery-item.is-film::after { content: "© Enzo Desbands"; font-size: 10px; opacity: .72; transform: none; }
+}
